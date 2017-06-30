@@ -46,7 +46,7 @@ remind:
 ```
 remind: setContentView(R.layout.customdialog_sample),
 
-布局customdialog_sample根布局必须为width = match_parent,height = mathch_parent.
+布局customdialog_sample根布局必须为width = match_parent,height = match_parent.
 
 layout/dialog_example.xml
 ```
