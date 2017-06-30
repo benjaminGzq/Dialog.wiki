@@ -12,7 +12,7 @@ Welcome to the Dialog wiki!
 windowNoTitle 属性去除action bar。remind: 是windowNoTitle属性，而非android：windowNoTitle属性。
 android:windowFullscreen 属性仅控制status bar的显示、隐藏。
 
-*custom dialog fullscreen style
+* custom dialog fullscreen style
 ```
 <!--remind:
               1.  android:windowIsFloating = false
