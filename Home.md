@@ -93,6 +93,14 @@ layout/dialog_example.xml
 
 ```
 
+* AppCompatDialog
+```
+ supportRequestWindowFeature(Window.FEATURE_NO_TITLE);//去标题栏
+```
+* Dialog
+```
+requestWindowFeature(Window.FEATURE_NO_TITLE);
+```
 
 
 
