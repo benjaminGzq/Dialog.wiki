@@ -44,7 +44,26 @@ remind:
         getWindow().setAttributes(attributes);
     }
 ```
+remind: setContentView(R.layout.customdialog_sample),
+布局customdialog_sample根布局必须为width = match_parent,height = mathch_parent.
+layout/dialog_example.xml
+```
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal|center_vertical"
+    android:orientation="vertical">
 
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:background="#33000000"
+        android:src="@drawable/me2" />
+</LinearLayout>
+```
 
 
 
