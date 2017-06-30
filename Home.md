@@ -66,6 +66,32 @@ layout/dialog_example.xml
         android:src="@drawable/me2" />
 </LinearLayout>
 ```
+* dialog 其他的 style
+```
+<item name="android:windowBackground">@null</item>
+
+当宽度距离window边界始终存在一段距离时，设置这个属性。
+```
+
+```
+ <item name="android:backgroundDimAmount">0.3</item>
+
+修改dialog dim area 的灰度。
+
+```
+```
+ <item name="android:windowAnimationStyle">@style/dialog_animation</item>
+
+为dialog内部view设置进入、退出动画。
+
+定义进入、退出动画
+
+<style name="dialog_animation" parent="android:Animation">
+        <item name="@android:windowEnterAnimation">@anim/push_bottom_in</item>
+        <item name="@android:windowExitAnimation">@anim/push_bottom_out</item>
+</style>
+
+```
 
 
 
